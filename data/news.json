@@ -1,59 +1,115 @@
 [
   {
+    "title": "Introducing Clemence Munro MKII",
+    "link": "https://www.hodinkee.com/articles/clemence-munro-mkii",
+    "source": "Hodinkee",
+    "published": "2026-12-08T20:00:00+00:00",
+    "thumbnail": "https://hodinkee.imgix.net/uploads/articles/ffd5f443-2aaa-40ec-ab94-7ab8fb8f914e/Hero_Pitch-Black-Portrait_HQ.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop"
+  },
+  {
+    "title": "Ming’s Final Launch of the Year is a Three Piece Collaboration with Artist Jason Anderson",
+    "link": "https://wornandwound.com/mings-final-launch-of-the-year-is-a-three-piece-collaboration-with-artist-jason-anderson/",
+    "source": "Worn & Wound",
+    "published": "2026-12-08T19:00:34+00:00",
+    "thumbnail": "https://wornandwound.com/library/uploads/2026/12/Ming-x-Jason-Anderson-40.jpg"
+  },
+  {
+    "title": "(VIDEO) The New Baltic Stepgraph Pebble Collection",
+    "link": "https://www.youtube.com/shorts/uDGxeZ8eRVI",
+    "source": "Hodinkee",
+    "published": "2026-12-08T19:00:29+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/uDGxeZ8eRVI/hqdefault.jpg"
+  },
+  {
+    "title": "Introducing The Unimatic Modello Cinque \"SuperSlim\"",
+    "link": "https://www.hodinkee.com/articles/unimatic-superslim",
+    "source": "Hodinkee",
+    "published": "2026-12-08T18:00:00+00:00",
+    "thumbnail": "https://hodinkee.imgix.net/uploads/articles/bc7f71ff-1a30-48df-a4b1-da8ace366e24/unimaticmodellocinqueheader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop"
+  },
+  {
+    "title": "Introducing: From Canvas To Wrist With The Minx x Jason Anderson 37.JA",
+    "link": "https://monochrome-watches.com/introducing-ming-watches-jason-anderson-37-ja-limited-edition-artistic-dial-painting-specs-price/",
+    "source": "Monochrome Watches",
+    "published": "2026-12-08T17:00:45+00:00",
+    "thumbnail": "https://monochrome-watches.com/app/uploads/2026/12/Ming-x-Jason-Anderson-37.JA-Series-Featured.jpg"
+  },
+  {
+    "title": "Introducing The Ming × Jason Anderson 37.JA Series: Blue, Red, And Yellow Limited Editions",
+    "link": "https://www.fratellowatches.com/introducing-the-ming-x-jason-anderson-37-ja-series/",
+    "source": "Fratello Watches – The Magazine Dedicated To Luxury Watches",
+    "published": "2026-12-08T17:00:03+00:00",
+    "thumbnail": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/37.JA-Series_1.jpg"
+  },
+  {
+    "title": "(VIDEO) Charley Hull talks WTGL",
+    "link": "https://www.youtube.com/shorts/KwoObMvyV-A",
+    "source": "OMEGA",
+    "published": "2026-12-08T16:00:34+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/KwoObMvyV-A/hqdefault.jpg"
+  },
+  {
+    "title": "Dispatch A Diary Of My Week In Geneva For The 2026 Grand Prix d’Horlogerie De Geneve",
+    "link": "https://www.hodinkee.com/articles/a-photo-diary-of-my-week-in-geneva-for-the-2026-grand-prix-dhorlogerie-de-geneve",
+    "source": "Hodinkee",
+    "published": "2026-12-08T16:00:00+00:00",
+    "thumbnail": "https://hodinkee.imgix.net/uploads/articles/732d0a34-e603-4753-92be-3adac1b1a0ff/Hero_GPHG.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop"
+  },
+  {
+    "title": "Review: The Ressence Type 11 Is a Greatest Hits Album With Bonus Tracks",
+    "link": "https://wornandwound.com/review/review-the-ressence-type-11-is-a-greatest-hits-album-with-bonus-tracks/",
+    "source": "Worn & Wound",
+    "published": "2026-12-08T15:00:09+00:00",
+    "thumbnail": ""
+  },
+  {
+    "title": "First Look: The Nano Foudroyante, Greubel Forsey's Compact Chronograph, Now in Titanium",
+    "link": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/",
+    "source": "Monochrome Watches",
+    "published": "2026-12-08T13:01:55+00:00",
+    "thumbnail": "https://monochrome-watches.com/app/uploads/2026/12/Greubel-Forsey-Nano-Foudroyante-Titanium-Hand-Wound-Chronograph-review-1.jpg"
+  },
+  {
+    "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
+    "link": "https://www.fratellowatches.com/introducing-the-horage-revolution-3-superjust-microreg/",
+    "source": "Fratello Watches – The Magazine Dedicated To Luxury Watches",
+    "published": "2026-12-08T13:00:32+00:00",
+    "thumbnail": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Horage-Superjust-header.jpg"
+  },
+  {
+    "title": "(VIDEO) Patek Philippe 5970G Perpetual Calendar Chrono (5970G-001) 1-Minute Watch Review",
+    "link": "https://www.youtube.com/shorts/MolpjQAf5vo",
+    "source": "The 1916 Company Watch Reviews",
+    "published": "2026-12-08T12:00:34+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/MolpjQAf5vo/hqdefault.jpg"
+  },
+  {
+    "title": "First Look: The Krayon Anyday Now In Rose Gold",
+    "link": "https://monochrome-watches.com/first-look-krayon-anyday-rose-gold-independent-watchmaking-calendar-in-house-specs-price-review/",
+    "source": "Monochrome Watches",
+    "published": "2026-12-08T11:05:25+00:00",
+    "thumbnail": "https://monochrome-watches.com/app/uploads/2026/12/Krayon-Anyday-Rose-Gold-Featured.jpg"
+  },
+  {
+    "title": "The David Candaux DC55 Takes Movement To The Extreme",
+    "link": "https://www.fratellowatches.com/the-david-candaux-dc55-takes-movement-to-the-extreme/",
+    "source": "Fratello Watches – The Magazine Dedicated To Luxury Watches",
+    "published": "2026-12-08T10:24:50+00:00",
+    "thumbnail": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/L1180568-2.jpg"
+  },
+  {
+    "title": "A. Lange & Söhne Odysseus Platinum Limited Edition",
+    "link": "https://revolution.watch/mxl/a-lange-sohne-odysseus-platinum-limited-edition/",
+    "source": "Revolution México y LATAM",
+    "published": "2026-12-08T09:23:30+00:00",
+    "thumbnail": "https://revolution.watch/mxl/wp-content/uploads/2026/12/01-ALS-Odysseus-1024x396.jpg"
+  },
+  {
     "title": "Highlights from a Weekend of Auctions in New York: Christie’s and Phillips",
     "link": "https://wornandwound.com/highlights-from-a-weekend-of-auctions-in-new-york-christies-and-phillips/",
     "source": "Worn & Wound",
     "published": "2026-12-07T20:00:19+00:00",
     "thumbnail": "https://wornandwound.com/library/uploads/2026/12/NYC-Auction-weekend-22.jpg"
-  },
-  {
-    "title": "Hands-on: The Studio Underd0g 04Series Calendar, Colour Meets Complication",
-    "link": "https://monochrome-watches.com/hands-on-review-studio-underd0g-04series-calendar-overcast-cloud10-arabian-sky-shepherds-delight-seagull-st2115b-price-specs-comparison/",
-    "source": "Monochrome Watches",
-    "published": "2026-12-07T17:00:26+00:00",
-    "thumbnail": "https://monochrome-watches.com/app/uploads/2026/12/Studio-Underd0g-04Series-jumping-calendar-Featured.jpg"
-  },
-  {
-    "title": "Introducing: The Arken Parabellum — A Titanium GMT Built To Be Prepared",
-    "link": "https://www.fratellowatches.com/introducing-the-arken-parabellum-a-titanium-gmt-built-to-be-prepared/",
-    "source": "Fratello Watches – The Magazine Dedicated To Luxury Watches",
-    "published": "2026-12-07T16:00:40+00:00",
-    "thumbnail": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Arken-Parabellum-2.jpg"
-  },
-  {
-    "title": "Introducing The Arken Parabellum [Live Pics & Review]",
-    "link": "https://www.hodinkee.com/articles/the-arken-parabellum-live-pics-and-review",
-    "source": "Hodinkee",
-    "published": "2026-12-07T16:00:00+00:00",
-    "thumbnail": "https://hodinkee.imgix.net/uploads/articles/6487d261-846b-47dc-b3fd-90dda83e20bf/L1070986.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop"
-  },
-  {
-    "title": "A Guide to American Made EDC",
-    "link": "https://wornandwound.com/a-guide-to-american-made-edc/",
-    "source": "Worn & Wound",
-    "published": "2026-12-07T15:00:39+00:00",
-    "thumbnail": "https://wornandwound.com/library/uploads/2026/12/American-EDC-guide-3.jpg"
-  },
-  {
-    "title": "Introducing \"The Pursuit Of Time,\" A New Book From Roger W. Smith OBE, Published By Hodinkee",
-    "link": "https://www.hodinkee.com/articles/a-new-book-from-roger-w-smith-published-by-us-at-hodinkee",
-    "source": "Hodinkee",
-    "published": "2026-12-07T13:00:00+00:00",
-    "thumbnail": "https://hodinkee.imgix.net/uploads/articles/6f71d42d-f134-4ad2-91cb-a2fec99cefcf/EY6A6379-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop"
-  },
-  {
-    "title": "(VIDEO) De Bethune DB28 DB28TIS5C6PS Watch Review",
-    "link": "https://www.youtube.com/shorts/l9HA8C3bbz8",
-    "source": "The 1916 Company Watch Reviews",
-    "published": "2026-12-07T12:00:35+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/l9HA8C3bbz8/hqdefault.jpg"
-  },
-  {
-    "title": "Introducing: The New Chopard Classic Tour Auto Chronograph 2027",
-    "link": "https://monochrome-watches.com/introducing-chopard-mille-miglia-classic-chronograph-tour-auto-2027-specs-review-price/",
-    "source": "Monochrome Watches",
-    "published": "2026-12-07T11:05:36+00:00",
-    "thumbnail": "https://monochrome-watches.com/app/uploads/2026/12/Chopard-Classic-Chronograph-Tour-Auto-2027-Featured.jpg"
   },
   {
     "title": "Frederique Constant: juego, set y hora",
@@ -63,53 +119,11 @@
     "thumbnail": "https://revolution.watch/mxl/wp-content/uploads/2026/12/11-Frederique-Constant-PEL-1-1024x396.jpg"
   },
   {
-    "title": "First Look: The A. Lange & Söhne Odysseus now in Platinum",
-    "link": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
-    "source": "Monochrome Watches",
-    "published": "2026-12-07T09:01:32+00:00",
-    "thumbnail": "https://monochrome-watches.com/app/uploads/2026/12/2026-A-Lange-Sohne-Odysseus-Platinum-Silver-Dial-Rubber-Strap-363.025F-Limited-Review-8.jpg"
-  },
-  {
-    "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
-    "link": "https://www.fratellowatches.com/introducing-the-new-a-lange-sohne-odysseus-in-platinum/",
-    "source": "Fratello Watches – The Magazine Dedicated To Luxury Watches",
-    "published": "2026-12-07T09:00:48+00:00",
-    "thumbnail": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/A.-Lange-Sohne_363_025_B06_ODYSSEUS_Platinum_2026.jpg"
-  },
-  {
-    "title": "Introducing The A. Lange & Söhne Odysseus Platinum",
-    "link": "https://www.hodinkee.com/articles/a-lange-and-sohne-odysseus-platinum",
-    "source": "Hodinkee",
-    "published": "2026-12-07T09:00:00+00:00",
-    "thumbnail": "https://hodinkee.imgix.net/uploads/images/cf8b4ee7-afcb-4ef2-8f2c-6f525576b577/ALS_363_025_B07_ODYSSEUS_2026.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop"
-  },
-  {
-    "title": "(VIDEO) Charley Hull and Céline Boutier Explain the WTGL",
-    "link": "https://www.youtube.com/shorts/fdtMZRAIpt0",
-    "source": "OMEGA",
-    "published": "2026-12-07T08:00:25+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/fdtMZRAIpt0/hqdefault.jpg"
-  },
-  {
-    "title": "Hands-On With The Lucent Steel Chopard Alpine Eagle 41 XP Flying Tourbillon With Diamonds",
-    "link": "https://www.fratellowatches.com/hands-on-with-the-chopard-alpine-eagle-41-xp-flying-tourbillon/",
-    "source": "Fratello Watches – The Magazine Dedicated To Luxury Watches",
-    "published": "2026-12-07T06:00:41+00:00",
-    "thumbnail": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Chopard-Alpine-Eagle-41-XP-Flying-Tourbillon-with-diamonds-298616-2001.jpg"
-  },
-  {
     "title": "(VIDEO) Why I think Omega LOST James Bond + Why JLC is BETTER",
     "link": "https://www.youtube.com/watch?v=p94Gc2RDvfI",
     "source": "Adrian Barker",
     "published": "2026-12-06T19:51:26+00:00",
     "thumbnail": "https://i1.ytimg.com/vi/p94Gc2RDvfI/hqdefault.jpg"
-  },
-  {
-    "title": "(VIDEO) Watches From The Further Mis-Adventures of Cliff Booth",
-    "link": "https://www.youtube.com/shorts/XdT6kIa_zaA",
-    "source": "Hodinkee",
-    "published": "2026-12-06T15:06:16+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/XdT6kIa_zaA/hqdefault.jpg"
   },
   {
     "title": "(VIDEO) Perhaps the Most Underrated Luxury Watch We Sell - Glashütte Original Senator Meissen",
@@ -126,32 +140,11 @@
     "thumbnail": "https://i4.ytimg.com/vi/w3P9HpeC7u8/hqdefault.jpg"
   },
   {
-    "title": "Zenith plans shift to ultra-high-end watchmaking by 2029 amid workforce restructuring",
-    "link": "http://www.timeandwatches.com/2026/12/zenith-watches-restructuring-2029-strategy.html",
-    "source": "Time and Watches",
-    "published": "2026-12-06T06:46:55+00:00",
-    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5MQ9PApivUNw90Uz2mMJC_zFvVkvP6ggCy7aQTF-iZgHmgXVydMO1PpMg5YMyxZpdGYim-fXWl6JQcG8vgkKrCBGsI5Rw-i0XfKjuP0HjjrX0f_9SDfaTMnwotpfytLsvbnGetwop29kJ1PRchH52V6kOJVEfISMOGL5nCcfvYLDen3aE_WfLb0WEB1c/w1200-h630-p-k-no-nu/Zenith%20Watches%20headquarters_02.jpg"
-  },
-  {
-    "title": "Watches, Stories, & Gear: A 3-D Printed Clock, Dune-Inspired Shoes, and Dating in the Age of AI",
-    "link": "https://wornandwound.com/watches-stories-gear-a-3-d-printed-clock-dune-inspired-shoes-and-dating-in-the-age-of-ai/",
-    "source": "Worn & Wound",
-    "published": "2026-12-05T15:00:51+00:00",
-    "thumbnail": ""
-  },
-  {
     "title": "Breguet: nácar, jade y oro para el Año de la Cabra",
     "link": "https://revolution.watch/mxl/breguet-nacar-jade-y-oro-para-el-ano-de-la-cabra/",
     "source": "Revolution México y LATAM",
     "published": "2026-12-04T10:00:08+00:00",
     "thumbnail": "https://revolution.watch/mxl/wp-content/uploads/2026/12/BREGUET_CLASSIQUE_7155_CNY_LIFESTYLE_3_LOW-1024x576.jpg"
-  },
-  {
-    "title": "Frederique Constant Classic Tourbillon Perpetual Calendar con marquetería en zafiro",
-    "link": "https://revolution.watch/mxl/frederique-constant-classic-tourbillon-perpetual-calendar-con-marqueteria-en-zafiro/",
-    "source": "Revolution México y LATAM",
-    "published": "2026-12-03T09:33:26+00:00",
-    "thumbnail": "https://revolution.watch/mxl/wp-content/uploads/2026/12/Detail_FC-975N3H6_SD-1024x767.jpg"
   },
   {
     "title": "Farer Hewlett II 40mm Review",
